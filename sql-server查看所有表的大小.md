@@ -67,3 +67,12 @@
           f.name = 'MS_Description'
     --where d.name = '表名'---查询固定表，如果所有，去掉where条件
     ORDER BY d.name, a.colorder
+#解决2005以上版本sysproperties替换成sys.extended_properties的问题
+    if exists (select 1 from sysobjects where name = 'sysproperties'and xtype = 'V')
+    begin
+        DROP VIEW sysproperties
+    end
+        GO
+        CREATE VIEW sysproperties
+    AS
+     SELECT class AS id,Minor_id AS sMallid,* from sys.extended_properties
