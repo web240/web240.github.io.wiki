@@ -1,57 +1,105 @@
-select SUBSTRING(dbo.fun_getPY(name),1,1),* from dbo.ShopNum1_DispatchRegion order by Name collate Chinese_PRC_CS_AS_KS_WS
-select dbo.fun_getPY('中国人') 首拼 
-/* 
-获取汉字的首拼音 
-如果是非汉字字符 
-*/ 
-create function [dbo].[fun_getPY] 
-( 
-@str nvarchar(4000) 
-) 
-returns nvarchar(4000) 
-as 
-begin 
-declare @word nchar(1),@PY nvarchar(4000) 
-set @PY='' 
-while len(@str)>0 
-begin 
-set @word=left(@str,1) 
---如果非汉字字符，返回原字符 
-set @PY=@PY+(case when unicode(@word) between 19968 and 19968+20901 
-then ( 
-select top 1 PY 
-from 
-( 
-select 'A' as PY,N'驁' as word 
-union all select 'B',N'簿' 
-union all select 'C',N'錯' 
-union all select 'D',N'鵽' 
-union all select 'E',N'樲' 
-union all select 'F',N'鰒' 
-union all select 'G',N'腂' 
-union all select 'H',N'夻' 
-union all select 'J',N'攈' 
-union all select 'K',N'穒' 
-union all select 'L',N'鱳' 
-union all select 'M',N'旀' 
-union all select 'N',N'桛' 
-union all select 'O',N'漚' 
-union all select 'P',N'曝' 
-union all select 'Q',N'囕' 
-union all select 'R',N'鶸' 
-union all select 'S',N'蜶' 
-union all select 'T',N'籜' 
-union all select 'W',N'鶩' 
-union all select 'X',N'鑂' 
-union all select 'Y',N'韻' 
-union all select 'Z',N'咗' 
-) T 
-where word>=@word collate Chinese_PRC_CS_AS_KS_WS 
-order by PY ASC 
-) 
-else @word 
-end) 
-set @str=right(@str,len(@str)-1) 
-end 
-return upper(@PY) 
-end 
+    ```
+	SELECT  SUBSTRING(dbo.fun_getPY(name), 1, 1) ,
+            *
+    FROM    dbo.ShopNum1_DispatchRegion
+    ORDER BY Name COLLATE Chinese_PRC_CS_AS_KS_WS
+    SELECT  dbo.fun_getPY('中国人') 首拼 
+    /* 
+    获取汉字的首拼音 
+    如果是非汉字字符 
+    */ 
+    CREATE FUNCTION [dbo].[fun_getPY] ( @str NVARCHAR(4000) )
+RETURNS NVARCHAR(4000)
+    AS
+        BEGIN 
+            DECLARE @word NCHAR(1) ,
+                @PY NVARCHAR(4000) 
+            SET @PY = '' 
+            WHILE LEN(@str) > 0
+                BEGIN 
+                    SET @word = LEFT(@str, 1) 
+    --如果非汉字字符，返回原字符 
+                    SET @PY = @PY
+                        + ( CASE WHEN UNICODE(@word) BETWEEN 19968 AND 19968
+                                      + 20901
+                                 THEN ( SELECT TOP 1
+                                                PY
+                                        FROM    ( SELECT    'A' AS PY ,
+                                                            N'驁' AS word
+                                                  UNION ALL
+                                                  SELECT    'B' ,
+                                                            N'簿'
+                                                  UNION ALL
+                                                  SELECT    'C' ,
+                                                            N'錯'
+                                                  UNION ALL
+                                                  SELECT    'D' ,
+                                                            N'鵽'
+                                                  UNION ALL
+                                                  SELECT    'E' ,
+                                                            N'樲'
+                                                  UNION ALL
+                                                  SELECT    'F' ,
+                                                            N'鰒'
+                                                  UNION ALL
+                                                  SELECT    'G' ,
+                                                            N'腂'
+                                                  UNION ALL
+                                                  SELECT    'H' ,
+                                                            N'夻'
+                                                  UNION ALL
+                                                  SELECT    'J' ,
+                                                            N'攈'
+                                                  UNION ALL
+                                                  SELECT    'K' ,
+                                                            N'穒'
+                                                  UNION ALL
+                                                  SELECT    'L' ,
+                                                            N'鱳'
+                                                  UNION ALL
+                                                  SELECT    'M' ,
+                                                            N'旀'
+                                                  UNION ALL
+                                                  SELECT    'N' ,
+                                                            N'桛'
+                                                  UNION ALL
+                                                  SELECT    'O' ,
+                                                            N'漚'
+                                                  UNION ALL
+                                                  SELECT    'P' ,
+                                                            N'曝'
+                                                  UNION ALL
+                                                  SELECT    'Q' ,
+                                                            N'囕'
+                                                  UNION ALL
+                                                  SELECT    'R' ,
+                                                            N'鶸'
+                                                  UNION ALL
+                                                  SELECT    'S' ,
+                                                            N'蜶'
+                                                  UNION ALL
+                                                  SELECT    'T' ,
+                                                            N'籜'
+                                                  UNION ALL
+                                                  SELECT    'W' ,
+                                                            N'鶩'
+                                                  UNION ALL
+                                                  SELECT    'X' ,
+                                                            N'鑂'
+                                                  UNION ALL
+                                                  SELECT    'Y' ,
+                                                            N'韻'
+                                                  UNION ALL
+                                                  SELECT    'Z' ,
+                                                            N'咗'
+                                                ) T
+                                        WHERE   word >= @word COLLATE Chinese_PRC_CS_AS_KS_WS
+                                        ORDER BY PY ASC
+                                      )
+                                 ELSE @word
+                            END ) 
+                    SET @str = RIGHT(@str, LEN(@str) - 1) 
+                END 
+            RETURN UPPER(@PY) 
+        END 
+```

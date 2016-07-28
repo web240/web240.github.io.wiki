@@ -157,32 +157,7 @@ File -> Preferences -> Keyboard Shortcuts
 
 修改keybindings.json，我的显示在这里C:\Users\Administrator\AppData\Roaming\Code\User\keybindings.json
 
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
+
 // Place your key bindings in this file to overwrite the defaults
 [
     //ctrl+space被切换输入法快捷键占用
@@ -217,13 +192,6 @@ File -> Preferences -> Keyboard Shortcuts
 
 由于每次输入箭头函数() => {}太烦了，我这里加入一段加入一段
 
-1
-2
-3
-4
-5
-6
-7
 "arrow function": {
 	"prefix": "func",
 	"body": [
@@ -241,11 +209,6 @@ File -> Preferences -> Keyboard Shortcuts
 C:\Users\Administrator\AppData\Roaming\Code\User\keybindings.json
 加入
 
-1
-2
-3
-4
-5
 // Place your key bindings in this file to overwrite the defaults
 [
 { "key": "ctrl+alt+space",            "command": "editor.action.triggerSuggest",
@@ -259,13 +222,7 @@ File - Open Folder 打开项目的目录
 
 输入
 
-1
-2
-3
-4
-5
-6
-7
+
 {
     "compilerOptions": {
         "target": "ES5",

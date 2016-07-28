@@ -285,120 +285,120 @@
 
 #编辑相关的键盘快捷键
 
-Ctrl + Enter = 在当前行插入空行
-
-Ctrl + Shift + Enter = 在当前行下方插入空行
-
-Ctrl +空格键 = 使用IntelliSense（智能感知）自动完成
-
-Alt + Shift +箭头键(←,↑,↓,→) = 选择代码的自定义部分
-
-Ctrl + } = 匹配大括号、括号
-
-Ctrl + Shift +} = 在匹配的括号、括号内选择文本
-
-Ctrl + Shift + S = 保存所有文件和项目
-
-Ctrl + K，Ctrl + C = 注释选定行
-
-Ctrl + K，Ctrl + U = 取消选定行的注释
-
-Ctrl + K，Ctrl + D = 正确对齐所有代码
-
-Shift + End = 从头到尾选择整行
-
-Shift + Home = 从尾到头选择整行
-
-Ctrl + Delete = 删除光标右侧的所有字
+    Ctrl + Enter = 在当前行插入空行
+    
+    Ctrl + Shift + Enter = 在当前行下方插入空行
+    
+    Ctrl +空格键 = 使用IntelliSense（智能感知）自动完成
+    
+    Alt + Shift +箭头键(←,↑,↓,→) = 选择代码的自定义部分
+    
+    Ctrl + } = 匹配大括号、括号
+    
+    Ctrl + Shift +} = 在匹配的括号、括号内选择文本
+    
+    Ctrl + Shift + S = 保存所有文件和项目
+    
+    Ctrl + K，Ctrl + C = 注释选定行
+    
+    Ctrl + K，Ctrl + U = 取消选定行的注释
+    
+    Ctrl + K，Ctrl + D = 正确对齐所有代码
+    
+    Shift + End = 从头到尾选择整行
+    
+    Shift + Home = 从尾到头选择整行
+    
+    Ctrl + Delete = 删除光标右侧的所有字
 
 #导航相关的键盘快捷键
 
-Ctrl +Up/Down = 滚动窗口但不移动光标
-
-Ctrl + - = 让光标移动到它先前的位置
-
-Ctrl ++ = 让光标移动到下一个位置
-
-F12 = 转到定义
+    Ctrl +Up/Down = 滚动窗口但不移动光标
+    
+    Ctrl + - = 让光标移动到它先前的位置
+    
+    Ctrl ++ = 让光标移动到下一个位置
+    
+    F12 = 转到定义
 
 #调试相关的键盘快捷键
-
-Ctrl + Alt + P = 附加到进程
-
-F10 = 调试单步执行
-
-F5 = 开始调试
-
-Shift + F5 = 停止调试
-
-Ctrl + Alt + Q = 添加快捷匹配
-
-F9 = 设置或删除断点
+    
+    Ctrl + Alt + P = 附加到进程
+    
+    F10 = 调试单步执行
+    
+    F5 = 开始调试
+    
+    Shift + F5 = 停止调试
+    
+    Ctrl + Alt + Q = 添加快捷匹配
+    
+    F9 = 设置或删除断点
 
 #搜索相关的键盘快捷键
 
-Ctrl + K  Ctrl + K = 将当前行添加书签
-
-Ctrl + K  Ctrl + N = 导航至下一个书签
-
-Ctrl + . = 如果你键入一个类名如Collection<string>，且命名空间导入不正确的话，那么这个快捷方式组合将自动插入导入
-
-Ctrl + Shift + F = 在文件中查找
-
-Shift  + F12 = 查找所有引用
-
-Ctrl + F = 显示查找对话框
-
-Ctrl + H = 显示替换对话框
-
-Ctrl + G = 跳转到行号或行
-
-Ctrl + Shift + F = 查找所选条目在整个解决方案中的引用
-
-1. F5：启动调试
-
-2. F7 /Shift-F7：显示代码窗口或显示设计器窗口
-
-3.Alt-Enter：显示选中对象的属性（这是个常用的windows快捷键，可以用显示目录和文件的属性）
-
-4.F6 / Shift-F6 / Ctrl-Shift-B：生成解决方案/生成项目/生成解决方案
-
-5.Shift-Alt-C： 在项目里添加类
-
-6.Ctrl-K + Ctrl-C： 注释一段选择代码
-
-7.Ctrl-K + Ctrl-U： 取消一段选择代码的注释
-
-8.Ctrl-M + Ctrl-O / Ctrl-M + Ctrl-P： 折叠定义/展开所有代码（停止大纲显示 ）
-
-9.Ctrl-M + Ctrl+M：展开或折叠代码段（切换大纲显示）
-
-10.Ctrl-B + Ctrl-T：切换代码书签
-
-11.Ctrl-Alt-P：附加调试器的进程
-
-12.Ctrl-Alt-L：显示解决方案浏览器
-
-
-13.Ctrl-Shift-A / Alt-Shift-A：在项目里添加项/在项目里移除项
-
-
-1. 强迫智能感知：Ctrl+J；
-
-2.强迫智能感知显示参数信息：Ctrl-Shift-空格；
-
-3.格式化整个块：Ctrl+K+F
-
-4. 检查括号匹配（在左右括号间切换）： Ctrl +]
-
-5. 选中从光标起到行首（尾）间的代码： Shift + Home（End）
-
-6. 在方法定义和调用之点切换：Ctrl+Shift+7（8）
-
-7. 设置断点：F9
-
-8. 使用Tab增加缩进，Shift+Tab减少缩进
-
-9. 格式化整篇代码： Ctrl+K， D
-
-10. 设置书签：Ctrl+B+T，跳转书签：Ctrl+B+N
+    Ctrl + K  Ctrl + K = 将当前行添加书签
+    
+    Ctrl + K  Ctrl + N = 导航至下一个书签
+    
+    Ctrl + . = 如果你键入一个类名如Collection<string>，且命名空间导入不正确的话，那么这个快捷方式组合将自动插入导入
+    
+    Ctrl + Shift + F = 在文件中查找
+    
+    Shift  + F12 = 查找所有引用
+    
+    Ctrl + F = 显示查找对话框
+    
+    Ctrl + H = 显示替换对话框
+    
+    Ctrl + G = 跳转到行号或行
+    
+    Ctrl + Shift + F = 查找所选条目在整个解决方案中的引用
+    
+    1. F5：启动调试
+    
+    2. F7 /Shift-F7：显示代码窗口或显示设计器窗口
+    
+    3.Alt-Enter：显示选中对象的属性（这是个常用的windows快捷键，可以用显示目录和文件的属性）
+    
+    4.F6 / Shift-F6 / Ctrl-Shift-B：生成解决方案/生成项目/生成解决方案
+    
+    5.Shift-Alt-C： 在项目里添加类
+    
+    6.Ctrl-K + Ctrl-C： 注释一段选择代码
+    
+    7.Ctrl-K + Ctrl-U： 取消一段选择代码的注释
+    
+    8.Ctrl-M + Ctrl-O / Ctrl-M + Ctrl-P： 折叠定义/展开所有代码（停止大纲显示 ）
+    
+    9.Ctrl-M + Ctrl+M：展开或折叠代码段（切换大纲显示）
+    
+    10.Ctrl-B + Ctrl-T：切换代码书签
+    
+    11.Ctrl-Alt-P：附加调试器的进程
+    
+    12.Ctrl-Alt-L：显示解决方案浏览器
+    
+    
+    13.Ctrl-Shift-A / Alt-Shift-A：在项目里添加项/在项目里移除项
+    
+    
+    1. 强迫智能感知：Ctrl+J；
+    
+    2.强迫智能感知显示参数信息：Ctrl-Shift-空格；
+    
+    3.格式化整个块：Ctrl+K+F
+    
+    4. 检查括号匹配（在左右括号间切换）： Ctrl +]
+    
+    5. 选中从光标起到行首（尾）间的代码： Shift + Home（End）
+    
+    6. 在方法定义和调用之点切换：Ctrl+Shift+7（8）
+    
+    7. 设置断点：F9
+    
+    8. 使用Tab增加缩进，Shift+Tab减少缩进
+    
+    9. 格式化整篇代码： Ctrl+K， D
+    
+    10. 设置书签：Ctrl+B+T，跳转书签：Ctrl+B+N
