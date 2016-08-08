@@ -41,3 +41,69 @@ $("#amount").on('blur', function () {
     $amountInput.val(($amountInput.val().replace(/\.$/g, "")));
 });
 ```
+
+##方法二
+```
+$(document).on('keypress', '#id', function (e) {
+    // 在 keypress 事件中拦截错误输入
+
+    var sCharCode = String.fromCharCode(e.charCode);
+    var sValue = this.value;
+
+    if (/[^0-9.]/g.test(sCharCode) || __getRegex(sCharCode).test(sValue)) {
+        return false;
+    }
+
+    /**
+     * 根据用户输入的字符获取相关的正则表达式
+     * @param  {string} sCharCode 用户输入的字符，如 'a'，'1'，'.' 等等
+     * @return {regexp} patt 正则表达式
+     */
+    function __getRegex (sCharCode) {
+        var patt;
+        if (/[0]/g.test(sCharCode)) {
+            // 判断是否为空
+            patt = /^$/g;
+        } else if (/[.]/g.test(sCharCode)) {
+            // 判断是否已经包含 . 字符或者为空
+            patt = /((\.)|(^$))/g;
+        } else if (/[1-9]/g.test(sCharCode)) {
+            // 判断是否已经到达小数点后两位
+            patt = /\.\d{2}$/g;
+        }
+        return patt;
+    }
+}).on('keyup paste', '#id', function () {
+    // 在 keyup paste 事件中进行完整字符串检测
+
+    var patt = /^((?!0)\d+(\.\d{1,2})?)$/g;
+
+    if (!patt.test(this.value)) {
+        // 错误提示相关代码，边框变红、气泡提示什么的
+        console.log('输入格式不正确！');                
+    }
+});
+--- 
+^((?!0)\d+(.\d{1,2})?)$
+
+^ 表示开头
+(?!0) 不能以 0 开头
+\d+ 整数部分
+(\.\d{1,2})? 小数部分，其中 (\.\d{1,2}) 表示小数点后两位，? 表示匹配零次或一次
+$ 表示结尾
+```
+
+##三
+var reg = /^[1-9]\d*(?:\.\d{1,2}|\d*)$/;
+
+reg.test('0'); // false
+reg.test('0.'); // false
+reg.test('1.'); // false
+reg.test('.12'); // false
+reg.test('1.234') // false
+reg.test('1.23') // true
+reg.test('12.34') // true
+reg.test('1234') // true
+
+##四
+(^((?!0[0-9])\d+(\.\d{1,2})?)$)
