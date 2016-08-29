@@ -32,3 +32,40 @@
                 sUrlList[i++] = match.Groups["imgUrl"].Value;
             return sUrlList;
         }
+
+
+        public static string[] GetHtmlImageUrlList(string sHtmlText)
+        {
+            // 定义正则表达式用来匹配 img 标签
+            Regex regImg = new Regex(@"<img\b[^<>]*?\bsrc[\s\t\r\n]*=[\s\t\r\n]*[""']?[\s\t\r\n]*(?<imgUrl>[^\s\t\r\n""'<>]*)[^<>]*?/?[\s\t\r\n]*>", RegexOptions.IgnoreCase);
+            // 搜索匹配的字符串
+            MatchCollection matches = regImg.Matches(sHtmlText);
+            int i = 0;
+            string[] sUrlList = new string[matches.Count];
+            // 取得匹配项列表
+            foreach (Match match in matches)
+                sUrlList[i++] = match.Groups["imgUrl"].Value;
+            return sUrlList;
+        }
+        /** 
+ * 从HTML源码中提取图片路径，最后以一个 String 类型的 List 返回，如果不包含任何图片，则返回一个 size=0　的List 
+ * 需要注意的是，此方法只会提取以下格式的图片：.jpg|.bmp|.eps|.gif|.mif|.miff|.png|.tif|.tiff|.svg|.wmf|.jpe|.jpeg|.dib|.ico|.tga|.cut|.pic 
+ * @param htmlCode HTML源码 
+ * @return <img>标签 src 属性指向的图片地址的List集合 
+ * @author Carl He 
+ */
+        public static string getImageSrc(String htmlCode)
+        {
+            string html = @"<img width=""226"" height=""164"" alt=""caiyu"" width=""226"" height=""164"" alt=""caiyu"" src=""http://localhost:4677/UserDir/Images/3c7e9eec047148e9196b673998b898a5.jpg"" />应用开发测试<img alt="""" src=""http://localhost:4677/UserDir/Images/cebd0017aa6b743e4b90a70e.jpg"" />应用开发测试<a href=""http://localhost:4677/UserDir/Documents/f在区域自动气象站WEB平台中的应用(英文).pdf"">/UserDir/Documents/f在区域自动气象站WEB平台中的应用(英文).pdf</a>";
+            var regimg = new Regex(@"(?<=src\="").*?(?="")", RegexOptions.IgnoreCase);
+            var reghref = new Regex(@"(?<=href\="").*?(?="")", RegexOptions.IgnoreCase);
+            List<string> src = new List<string>();
+            List<string> href = new List<string>();
+            foreach (Match r in regimg.Matches(html)) { src.Add(r.Value); }
+            foreach (Match r in reghref.Matches(html)) { href.Add(r.Value); }  
+
+            Regex reg = new Regex(@"(?is)(<img[^>]*?src=|\bbackground(?:=|:url\())(?!['""]?http://)((['""])(?<img>[^'"">)]+)\3|(?<img>[^'""\s)>]+))", RegexOptions.IgnoreCase);
+            //Regex reg = new Regex(@"<img\b[^<>]*?\bsrc[\s\t\r\n]*=[\s\t\r\n]*[""']?[\s\t\r\n]*(?<imgUrl>[^\s\t\r\n""'<>]*)[^<>]*?/?[\s\t\r\n]*>", RegexOptions.IgnoreCase);
+            string result = reg.Replace(htmlCode, "$1$3http://****/${img}$3");
+            return result;
+        }
