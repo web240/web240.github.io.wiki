@@ -183,10 +183,10 @@ sit amet, consectetuer adipiscing elit.
         <代码写在这>
 当然，项目列表很可能会不小心产生，像是下面这样的写法
 
-1986. What a great season.
+    1986. What a great season.
 换句话说，也就是在行首出现数字-句点-空白，要避免这样的状况，你可以在句点前面加上反斜杠。
 
-1986\. What a great season.
+    1986\. What a great season.
 代码区块
 和程序相关的写作或是标签语言原始码通常会有已经排版好的代码区块，通常这些区块我们并不希望它以一般段落文件的方式去排版，而是照原来的样子显示，Markdown 会用 <pre> 和 <code> 标签来把代码区块包起来。
 
@@ -417,9 +417,9 @@ Markdown 使用一种和链接很相似的语法来标记图片，同样也允�
 
 行内式的图片语法看起来像是：
 
-![Alt text](/path/to/img.jpg)
-
-![Alt text](/path/to/img.jpg "Optional title")
+    ![Alt text](/path/to/img.jpg)
+    
+    ![Alt text](/path/to/img.jpg "Optional title")
 详细叙述如下：
 
 一个惊叹号 !
@@ -427,7 +427,7 @@ Markdown 使用一种和链接很相似的语法来标记图片，同样也允�
 接着一个普通括号，里面放上图片的网址，最后还可以用引号包住并加上 选择性的 'title' 文字。
 参考式的图片语法则长得像这样：
 
-![Alt text][id]
+    ![Alt text][id]
 「id」是图片参考的名称，图片参考的定义方式则和连结参考一样：
 
 [id]: url/to/image  "Optional title attribute"
@@ -440,18 +440,18 @@ Markdown 可以利用反斜杠来插入一些在语法中有其它意义的符�
 \*literal asterisks\*
 Markdown 支持以下这些符号前面加上反斜杠来帮助插入普通的符号：
 
-\   反斜线
-`   反引号
-*   星号
-_   底线
-{}  花括号
-[]  方括号
-()  括弧
-#   井字号
-+   加号
--   减号
-.   英文句点
-!   惊叹号
+    \   反斜线
+    `   反引号
+    *   星号
+    _   底线
+    {}  花括号
+    []  方括号
+    ()  括弧
+    #   井字号
+    +   加号
+    -   减号
+    .   英文句点
+    !   惊叹号
 自动链接
 Markdown 支持以比较简短的自动链接形式来处理网址和电子邮件信箱，只要是用方括号包起来， Markdown 就会自动把它转成链接。一般网址的链接文字就和链接地址一样，例如：
 
