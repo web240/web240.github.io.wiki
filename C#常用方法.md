@@ -6,3 +6,6 @@
 
 ##获取路径
 >string path=System.Web.HttpContext.Current.Server.MapPath();
+
+##服务器控件页面获取
+>var shipmentNumber=$("#<%=TextBoxShipmentNumber.ClientID %>");
