@@ -9,3 +9,6 @@
 
 ##服务器控件页面获取
 >var shipmentNumber=$("#<%=TextBoxShipmentNumber.ClientID %>");
+
+##服务器跨域
+>context.Response.AppendHeader("Access-Control-Allow-Origin", "*");
