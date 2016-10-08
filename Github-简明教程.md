@@ -92,7 +92,7 @@ github-account
 >git add <filename/>
 
 在合并改动之前，你可以使用如下命令预览差异：  
->git diff /<source_branch/> /<target_branch/>
+>git diff <source_branch/> <target_branch/>
 
 ##标签
 为软件发布创建标签是推荐的。这个概念早已存在，在 SVN 中也有。你可以执行如下命令创建一个叫做 1.0.0 的标签：
