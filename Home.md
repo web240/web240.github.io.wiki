@@ -9,7 +9,7 @@
 [JavaScript-高精度计算，解决float精度问题](JavaScript-高精度计算，解决float精度问题)	[javascript](javascript)		[javascript阻止默认事件的问题](javascript阻止默认事件的问题)		[jq-xss](jq-xss)		[js2](js2)		[js3](js3)		[js4](js4)		[js表单](js表单)		[js验证文本框不能输入非数字](js验证文本框不能输入非数字)		
 ###四、积累
 ###五、工具	
-[git操作](git操作)		[git操作1](git操作1)		[Github 简明教程](简明教程)	[Markdown语法](Markdown语法)					[wiki编写](wiki编写)		[正则](正则)		[正则11](正则11)		[正则2](正则2)		[正则22](正则22)		[正则表达式](正则表达式)		
+[git操作](git操作)		[git操作1](git操作1)		[Github 简明教程](Github 简明教程)	[Markdown语法](Markdown语法)					[wiki编写](wiki编写)		[正则](正则)		[正则11](正则11)		[正则2](正则2)		[正则22](正则22)		[正则表达式](正则表达式)		
 ###六、资源		
 [程序员](程序员)		
 ###七、其它		
