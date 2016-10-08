@@ -62,7 +62,7 @@ github-account
 可以把 master 换成你想要推送的任何分支。 
 
 如果你还没有克隆现有仓库，并欲将你的仓库连接到某个远程服务器，你可以使用如下命令添加：
->git remote add origin <server>
+>git remote add origin <server/>
 
 如此你就能够将你的改动推送到所添加的服务器上去了。
 ##分支
@@ -78,7 +78,7 @@ github-account
 >git branch -d feature_x
 
 除非你将分支推送到远端仓库，不然该分支就是 不为他人所见的：
->git push origin <branch>
+>git push origin <branch/>
 
 ##更新与合并
 要更新你的本地仓库至最新改动，执行：
@@ -86,18 +86,18 @@ github-account
 
 以在你的工作目录中 获取（fetch） 并 合并（merge） 远端的改动。  
 要合并其他分支到你的当前分支（例如 master），执行：
->git merge <branch>
+>git merge <branch/>
 
 在这两种情况下，git 都会尝试去自动合并改动。遗憾的是，这可能并非每次都成功，并可能出现冲突（conflicts）。 这时候就需要你修改这些文件来手动合并这些冲突（conflicts）。改完之后，你需要执行如下命令以将它们标记为合并成功：
->git add <filename>
+>git add <filename/>
 
-在合并改动之前，你可以使用如下命令预览差异：
->git diff <source_branch> <target_branch>
+在合并改动之前，你可以使用如下命令预览差异：  
+>git diff <source_branch/> <target_branch/>
 
 ##标签
 为软件发布创建标签是推荐的。这个概念早已存在，在 SVN 中也有。你可以执行如下命令创建一个叫做 1.0.0 的标签：
 	git tag 1.0.0 1b2e1d63ff
-1b2e1d63ff 是你想要标记的提交 ID 的前 10 位字符。可以使用下列命令获取提交 ID：
+1b2e1d63ff 是你想要标记的提交 ID 的前 10 位字符。可以使用下列命令获取提交 ID：  
 >git log
 
 你也可以使用少一点的提交 ID 前几位，只要它的指向具有唯一性。 
@@ -108,17 +108,17 @@ github-account
 
 此命令会使用 HEAD 中的最新内容替换掉你的工作目录中的文件。已添加到暂存区的改动以及新文件都不会受到影响。  
 假如你想丢弃你在本地的所有改动与提交，可以到服务器上获取最新的版本历史，并将你本地主分支指向它：
->git fetch origin
+>git fetch origin  
 >git reset --hard origin/master
 
-##实用小贴士
-内建的图形化 git：
-gitk
-彩色的 git 输出：
-git config color.ui true
-显示历史记录时，每个提交的信息只显示一行：
-git config format.pretty oneline
-交互式添加文件到暂存区：
+##实用小贴士  
+内建的图形化 git：  
+gitk  
+彩色的 git 输出：  
+git config color.ui true  
+显示历史记录时，每个提交的信息只显示一行：  
+git config format.pretty oneline  
+交互式添加文件到暂存区：  
 git add -i
 ##链接与资源
 ###图形化客户端
