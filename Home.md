@@ -4,7 +4,7 @@
 [C#常用方法](C#常用方法)	[C#开源](C#开源)	[C#正则匹配图片](C#正则匹配图片)	[C#解析xml、json](C#解析xml、json)	[Visual-Studio-Code](Visual-Studio-Code)		[Visual-Studio使用技巧整理](Visual-Studio使用技巧整理)		[VS2013新增的Browser-Link功能禁用](VS2013新增的Browser-Link功能禁用)
 [依赖注入](依赖注入)	[mvc项目在IIS访问出现404](mvc项目在IIS访问出现404)
 ###二、SQL相关
-[EF系统迁移](EF系统迁移)	[Sql-Server-2014密钥](Sql-Server-2014密钥)		[Sql-Server-操作](Sql-Server-操作)		[SQL-Server-汉字按首字母排序](SQL-Server-汉字按首字母排序)		[sql-server查看所有表的大小](sql-server查看所有表的大小)		[sql](sql)		[sql2](sql2)		[sql3](sql3)		[sqlserver查看操作日志](sqlserver查看操作日志)		[sqlserver生成银行卡号](sqlserver生成银行卡号)		[sql设置主键](sql设置主键)		[sql语句查询时强制区分大小写](sql语句查询时强制区分大小写)		[SQL常用语句](SQL常用语句)
+[EF系统迁移](EF系统迁移)	[Sql-Server-2014密钥](Sql-Server-2014密钥)		[Sql-Server-操作](Sql-Server-操作)		[SQL-Server-汉字按首字母排序](SQL-Server-汉字按首字母排序)		[sql-server查看所有表的大小](sql-server查看所有表的大小)		[sql](sql)		[sql2](sql2)		[sql3](sql3)		[sqlserver查看操作日志](sqlserver查看操作日志)		[sqlserver生成银行卡号](sqlserver生成银行卡号)		[sql设置主键](sql设置主键)		[sql语句查询时强制区分大小写](sql语句查询时强制区分大小写)		[SQL常用语句](SQL常用语句)  [sql汇总列到单元格](sql汇总列到单元格)
 ###三、JS相关
 [JavaScript-高精度计算，解决float精度问题](JavaScript-高精度计算，解决float精度问题)	[javascript](javascript)		[javascript阻止默认事件的问题](javascript阻止默认事件的问题)		[jq-xss](jq-xss)		[js2](js2)		[js3](js3)		[js4](js4)		[js表单](js表单)		[js验证文本框不能输入非数字](js验证文本框不能输入非数字)		[js变量存储问题](js变量存储问题)
 ###四、积累
