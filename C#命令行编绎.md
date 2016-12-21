@@ -1,0 +1,1 @@
+msbuild "F:\net\FXV8.1.1_hangzouaofeisi\PC\ShopNum1.Web_deploy\ShopNum1.Web_deploy.wdproj" /t:Build /p:Configuration=Release
