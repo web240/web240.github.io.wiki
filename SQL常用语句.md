@@ -25,3 +25,9 @@ GO
 
 RESTORE DATABASE [CityMallV8.4.1_junao5] FROM  DISK = N'F:\data\bak\CityMallV8.4.1_junao20161111.bak' WITH  FILE = 1,  MOVE N'CityMallV8.4.1_junao' TO N'F:\fabu\111.mdf',  MOVE N'CityMallV8.4.1_junao_log' TO N'F:\fabu\11.ldf',  KEEP_REPLICATION,  NOUNLOAD,  REPLACE,  STATS = 10
 GO
+
+
+===
+RESTORE DATABASE [CityMallV8.4.1_junao5] FROM  DISK = N'F:\CityMallV8.4.1_junao_backup_2017_02_04_0930.bak' WITH  FILE = 1,  MOVE N'CityMallV8.4.1_junao' TO N'F:\data\CityMallV8.4.1_junao5.mdf',  MOVE N'CityMallV8.4.1_junao_log' TO N'F:\data\CityMallV8.4.1_junao5.ldf',  KEEP_REPLICATION,  NOUNLOAD,  REPLACE,  STATS = 10
+GO
+
