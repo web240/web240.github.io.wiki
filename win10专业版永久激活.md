@@ -1,4 +1,11 @@
-WIin10企业版激活操作细节
+先输入KEYCHQTQ-GNFD4-VCPCC-8DJKX-CDKR4 
+断网用KMS_VL_ALL_6.6.1激活
+最后再联网激活一下，就变成永久激活，无数字，但不是180天了。
+下面这两个号也可以。
+XGVPP-NMH47-7TTHJ-W3FW7-8HV2C
+NH33C-4YW8R-DP7WK-H6R2G-KTPJR
+
+### WIin10企业版激活操作细节
 激活win10企业版具体点的操作方法方法如下：
 以管理员身份打开CMD命令行窗口，输入以下命令即可
 ```
