@@ -6,7 +6,7 @@
 ### 二、SQL相关
 [EF系统迁移](EF系统迁移)	[Sql-Server-2014密钥](Sql-Server-2014密钥)		[Sql-Server-操作](Sql-Server-操作)		[SQL-Server-汉字按首字母排序](SQL-Server-汉字按首字母排序)		[sql-server查看所有表的大小](sql-server查看所有表的大小)		[sql](sql)		[sql2](sql2)		[sql3](sql3)		[sqlserver查看操作日志](sqlserver查看操作日志)		[sqlserver生成银行卡号](sqlserver生成银行卡号)		[sql设置主键](sql设置主键)		[sql语句查询时强制区分大小写](sql语句查询时强制区分大小写)		[SQL常用语句](SQL常用语句)  [sql汇总列到单元格](sql汇总列到单元格)  [sql清除数据库中所有的表](sql清除数据库中所有的表)  [SQL清除重复记录](SQL清除重复记录)  [MongoDB备份与恢复](MongoDB备份与恢复)  [连接字符串](连接字符串)  [sql行转列](sql行转列)
 ### 三、JS相关
-[JavaScript-高精度计算，解决float精度问题](JavaScript-高精度计算，解决float精度问题)	[javascript](javascript)		[javascript阻止默认事件的问题](javascript阻止默认事件的问题)		[jq-xss](jq-xss)		[js2](js2)		[js3](js3)		[js4](js4)		[js表单](js表单)		[js验证文本框不能输入非数字](js验证文本框不能输入非数字)		[js变量存储问题](js变量存储问题)  [jq等价js方法](jq等价js方法)		[js技巧](js技巧)  [js、jq各种宽高](js、jq各种宽高)  [js就可以判断当前页面是在什么浏览器打开的](js就可以判断当前页面是在什么浏览器打开的)  [12个非常有用的JavaScript技巧](12个非常有用的JavaScript技巧)
+[JavaScript-高精度计算，解决float精度问题](JavaScript-高精度计算，解决float精度问题)	[javascript](javascript)		[javascript阻止默认事件的问题](javascript阻止默认事件的问题)		[jq-xss](jq-xss)		[js2](js2)		[js3](js3)		[js4](js4)		[js表单](js表单)		[js验证文本框不能输入非数字](js验证文本框不能输入非数字)		[js变量存储问题](js变量存储问题)  [jq等价js方法](jq等价js方法)		[js技巧](js技巧)  [js、jq各种宽高](js、jq各种宽高)  [js就可以判断当前页面是在什么浏览器打开的](js就可以判断当前页面是在什么浏览器打开的)  [12个非常有用的JavaScript技巧](12个非常有用的JavaScript技巧)  [js收集](js收集)
 ### 四、积累  
 [常用正则表达式](常用正则表达式)  [git下载大文件报错](git下载大文件报错)
 ### 五、工具	
