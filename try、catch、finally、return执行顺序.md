@@ -27,11 +27,11 @@ public static void main(String[] args) {
 ```
 运行结果：
 ````
-=============NoException==================
+>=============NoException==================
 i in try block is：10
 i in finally - from try or catch block is：9
 8
-===============================
+>===============================
 ```
 执行顺序：
    执行try块，执行到return语句时，先执行return的语句，--i，但是不返回到main方法，执行finally块，遇到finally块中的return语句，执行--i,并将值返回到main方法，这里就不会再回去返回try块中计算得到的值。
@@ -60,12 +60,12 @@ public static int NoException1(){
 ```
 运行结果：
 ```
-=============NoException1==================
+>=============NoException1==================
 i in try block is：10
 i in finally - from try or catch block is：9
 i in finally block is：8
 9
-===============================
+>===============================
 ```
 执行顺序：
    try中执行完return的语句后，不返回，执行finally块，finally块执行结束后，返回到try块中，返回i在try块中最后的值。
@@ -96,14 +96,14 @@ public static int WithException(){
 ```
 执行结果：
 ```
-=============WithException==================
+>=============WithException==================
 i in try block is：10
 i in catch - form try block is：10
 i in catch block is：9
 i in finally - from try or catch block is--8
 i in finally block is--7
 6
-===============================
+>===============================
 ```
 执行顺序：
    抛出异常后，执行catch块，在catch块的return的--i执行完后，并不直接返回而是执行finally，因finally中有return语句，所以，执行，返回结果6。
@@ -132,13 +132,13 @@ public static int WithException1(){
 ```
 执行结果：
 ````
-=============WithException1==================
+>=============WithException1==================
 i in try block is：10
 i in catch - form try block is：10
 i in finally - from try or catch block is：9
 i in finally block is：8
 9
-===============================
+>===============================
 ```
 执行顺序：
    抛出异常后，执行catch块，执行完finally语句后，依旧返回catch中的执行return语句后的值，而不是finally中修改的值。
@@ -170,13 +170,13 @@ public static int WithException2(){
 ```
 执行结果：
 ```
-=============WithException2==================
+>=============WithException2==================
 i in try block is：10
 i in catch - form try block is：10
 i in finally - from try or catch block is：10
 i in finally block is：8
 7
-===============================
+>===============================
 ```
 执行顺序：   
    try块中出现异常到catch，catch中出现异常到finally，finally中执行到return语句返回，不检查异常。
@@ -210,13 +210,13 @@ public static int WithException3(){
 ```
 执行结果：
 ```
-=============WithException3==================
+>=============WithException3==================
 i in try block is：10
 i in catch - form try block is：10
 i in finally - from try or catch block is：10
 i in finally block is：8
 7
-===============================
+>===============================
 ```
 ### 总体结论：
 结论一：
