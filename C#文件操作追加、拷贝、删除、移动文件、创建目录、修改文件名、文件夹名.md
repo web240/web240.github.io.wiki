@@ -1,4 +1,4 @@
-C#追加文件
+## C#追加文件
 ```
 　　　　StreamWriter sw = File.AppendText(Server.MapPath(".")+"\\myText.txt");
 　　　　sw.WriteLine("追逐理想");
@@ -7,26 +7,26 @@ C#追加文件
 　　　　sw.Flush();
 　　　　sw.Close();
 ```
-C#拷贝文件
+## C#拷贝文件
 ```
 　　　　string OrignFile,NewFile;
 　　　　OrignFile = Server.MapPath(".")+"\\myText.txt";
 　　　　NewFile = Server.MapPath(".")+"\\myTextCopy.txt";
 　　　　File.Copy(OrignFile,NewFile,true);
 ```
-C#删除文件
+## C#删除文件
 ```
 　　　　string delFile = Server.MapPath(".")+"\\myTextCopy.txt";
 　　　　File.Delete(delFile);
 ```
-C#移动文件
+## C#移动文件
 ```
 　　　　string OrignFile,NewFile;
 　　　　OrignFile = Server.MapPath(".")+"\\myText.txt";
 　　　　NewFile = Server.MapPath(".")+"\\myTextCopy.txt";
 　　　　File.Move(OrignFile,NewFile);
 ```
-C#创建目录
+## C#创建目录
 ```
 // 创建目录c:\sixAge
 　　　　DirectoryInfo d=Directory.CreateDirectory("c:\\sixAge");
@@ -41,7 +41,7 @@ C#创建目录
 // 创建目录c:\sixAge\sixAge2\sixAge2_1
 　　　　Directory.CreateDirectory("sixAge2\\sixAge2_1");
 ```
-递归删除文件夹及文件
+## 递归删除文件夹及文件
 ```
 〈%@PageLanguage=C#%〉  
 〈%@Importnamespace="System.IO"%〉  
@@ -84,23 +84,19 @@ stringaimPath)
 {  
 try  
 {  
-//检查目标目录是否以目录分割字  
-符结束如果不是则添加之  
+//检查目标目录是否以目录分割字符结束如果不是则添加之  
 if(aimPath[aimPath.Length-1]!=  Path.DirectorySeparatorChar)  
 aimPath+=Path.DirectorySeparatorChar;  
 //判断目标目录是否存在如果不存在则新建之  
 if(!Directory.Exists(aimPath))Directory.CreateDirectory(aimPath);  
-//得到源目录的文件列表，  
-该里面是包含文件以及目录路径的一个数组  
-//如果你指向copy目标文件下面的文件  
-而不包含目录请使用下面的方法  
+//得到源目录的文件列表，该里面是包含文件以及目录路径的一个数组  
+//如果你指向copy目标文件下面的文件而不包含目录请使用下面的方法  
 //string[]fileList=Directory.GetFiles(srcPath);  
 string[]fileList=Directory.GetFileSystemEntries(srcPath);  
 //遍历所有的文件和目录  
 foreach(stringfileinfileList)  
 {  
-//先当作目录处理如果存在这个  
-目录就递归Copy该目录下面的文件  
+//先当作目录处理如果存在这个目录就递归Copy该目录下面的文件  
 if(Directory.Exists(file))  
 CopyDir(file,aimPath+Path.GetFileName(file));  
 //否则直接Copy文件  
@@ -123,24 +119,17 @@ publicstaticvoidDeleteDir(stringaimPath)
 {  
 try  
 {  
-//检查目标目录是否以目录分割字  
-符结束如果不是则添加之  
-if(aimPath[aimPath.Length-1]!=  
-Path.DirectorySeparatorChar)  
+//检查目标目录是否以目录分割字符结束如果不是则添加之  
+if(aimPath[aimPath.Length-1]!=  Path.DirectorySeparatorChar)  
 aimPath+=Path.DirectorySeparatorChar;  
-//得到源目录的文件列表，  
-该里面是包含文件以及目录路径的一个数组  
-//如果你指向Delete目标文件下面的  
-文件而不包含目录请使用下面的方法  
-//string[]fileList=  
-Directory.GetFiles(aimPath);  
-string[]fileList=  
-Directory.GetFileSystemEntries(aimPath);  
+//得到源目录的文件列表，该里面是包含文件以及目录路径的一个数组  
+//如果你指向Delete目标文件下面的文件而不包含目录请使用下面的方法  
+//string[]fileList=  Directory.GetFiles(aimPath);  
+string[]fileList=  Directory.GetFileSystemEntries(aimPath);  
 //遍历所有的文件和目录  
 foreach(stringfileinfileList)  
 {  
-//先当作目录处理如果存在这个  
-目录就递归Delete该目录下面的文件  
+//先当作目录处理如果存在这个目录就递归Delete该目录下面的文件  
 if(Directory.Exists(file))  
 {  
 DeleteDir(aimPath+Path.GetFileName(file));  
@@ -164,9 +153,7 @@ MessageBox.Show(e.ToString());
 需要引用命名空间：  
 usingSystem.IO;  
 ///〈summary〉  
-///拷贝文件夹(包括子文件夹)到指定文件夹下,  
-源文件夹和目标文件夹均需绝对路径.  
-格式:CopyFolder(源文件夹,目标文件夹);  
+///拷贝文件夹(包括子文件夹)到指定文件夹下, 源文件夹和目标文件夹均需绝对路径. 格式:CopyFolder(源文件夹,目标文件夹);  
 ///〈/summary〉  
 ///〈paramname="strFromPath"〉〈/param〉  
 ///〈paramname="strToPath"〉〈/param〉  
@@ -203,36 +190,29 @@ string[]strFiles=Directory.GetFiles(strFromPath);
 for(inti=0;i〈strFiles.Length;i++)  
 {  
 //取得拷贝的文件名，只取文件名，地址截掉。  
-stringstrFileName=strFiles[i].Substring(  
-strFiles[i].LastIndexOf("\")+1,  
-strFiles[i].Length-strFiles[i].  
-LastIndexOf("\")-1);  
+stringstrFileName=strFiles[i].Substring(strFiles[i].LastIndexOf("\")+1,strFiles[i].Length-strFiles[i].LastIndexOf("\")-1);  
 //开始拷贝文件,true表示覆盖同名文件  
 File.Copy(strFiles[i],strToPath+"\" 
 +strFolderName+"\"+strFileName,true);  
 }  
  
 //创建DirectoryInfo实例  
-DirectoryInfodirInfo=newDirectoryInfo(  
-strFromPath);  
+DirectoryInfodirInfo=newDirectoryInfo(strFromPath);  
 //取得源文件夹下的所有子文件夹名称  
 DirectoryInfo[]ZiPath=dirInfo.GetDirectories();  
 for(intj=0;j〈ZiPath.Length;j++)  
 {  
 //获取所有子文件夹名  
-stringstrZiPath=strFromPath+"\"+  
-ZiPath[j].ToString();  
-//把得到的子文件夹当成新的源文件夹，  
-从头开始新一轮的拷贝  
-CopyFolder(strZiPath,strToPath+"\"+  
-strFolderName);  
+stringstrZiPath=strFromPath+"\"+ZiPath[j].ToString();  
+//把得到的子文件夹当成新的源文件夹，从头开始新一轮的拷贝  
+CopyFolder(strZiPath,strToPath+"\"+ strFolderName);  
 }  
 }  
  
 
  
  
-C#文件操作：读取文本文件
+## C#文件操作：读取文本文件
 ```
 /// 〈summary〉  
 /// 读取文本文件  
@@ -257,7 +237,7 @@ private void ReadFromTxtFile()
     }
 }
 ```
-C#文件操作：获取文件列表
+## C#文件操作：获取文件列表
 ```
 /// 〈summary〉  
 /// 获取文件列表  
@@ -369,7 +349,7 @@ private void GetFileList()
     }
 }
 ```
-C#文件操作：读取日志文件
+## C#文件操作：读取日志文件
 ```
 /// 〈summary〉  
 /// 读取日志文件  
@@ -405,7 +385,7 @@ private void ReadLogFile()
 }
 ``` 
  
-C#文件操作：写入日志文件
+## C#文件操作：写入日志文件
 ```
 /// 〈summary〉  
 /// 写入日志文件  
@@ -454,7 +434,7 @@ private void WriteLogFile(string input)
     }
 }
 ```
-C#文件操作：创建HTML文件
+## C#文件操作：创建HTML文件
 ```
 /// 〈summary〉  
 /// 创建HTML文件  
@@ -528,7 +508,7 @@ private void CreateHtmlFile()
 }
 
  ```
-CreateDirectory方法的使用
+## CreateDirectory方法的使用
 ```
 using System;
 using System.IO;
@@ -566,7 +546,7 @@ class Test
 }
 ```
  
-C#修改文件或文件夹名称
+## C#修改文件或文件夹名称
 ```
 参考文档，做了个demo，move()方法其实就是重命名的；另外，使用DirectoryInfo中的moveto也是可以实现的。
 sourceCode：
