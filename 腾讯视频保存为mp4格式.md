@@ -1,0 +1,1 @@
+打开开始，运行（或Windows徽标键+R），输入“cmd”回车，输入“E：”回车，然后输入“copy/b *.tdl video.mp4"对E盘下所有*.tdl合并成1.mp4文件。
