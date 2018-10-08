@@ -12,12 +12,12 @@
 >sc stop iisadmin  
 >net stop iisadmin   
 ### 创建Windows服务
->sc create services binpath= "F:\net\Services.exe" type= own start= demand displayname= "service test" depend= iisadmin/Schedule
-**注意：等号后面必须空一格**
+>sc create services binpath= "F:\net\Services.exe" type= own start= demand displayname= "service test" depend= iisadmin/Schedule  
+**注意：等号后面必须空一格**  
 创建服务后可以通过服务管理器来验证一下
 ### 删除Windows服务
->sc delete services
-**补充:如果用SC命令不能删除服务，可以从注册表里删除。**
+>sc delete services  
+**补充:如果用SC命令不能删除服务，可以从注册表里删除。**  
 >开始－＞运行　reg delete HKLM/SYSTEM/CurrentControlSet/Services/ServiceName
 ### 枚举Windows服务依存关系
 >sc enumdepend iisadmin
