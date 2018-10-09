@@ -2,7 +2,7 @@
 ## 目录  
 ### 一、C#相关
 [【C#常用方法】](C#常用方法)  [【C#开源】](C#开源)  [C#正则匹配图片](C#正则匹配图片)	[C#解析xml、json](C#解析xml、json)	[Visual-Studio-Code](Visual-Studio-Code)		[Visual-Studio使用技巧整理](Visual-Studio使用技巧整理)		[VS2013新增的Browser-Link功能禁用](VS2013新增的Browser-Link功能禁用)
-[依赖注入](依赖注入)	[mvc项目在IIS访问出现404](mvc项目在IIS访问出现404)  [IIS不支持WebAPI的处理](IIS不支持WebAPI的处理)  [C#命令行编绎](C#命令行编绎)  [snowflake算法](snowflake算法)  [mvc的Views目录下存放css,js,html文件的解决方案](mvc的Views目录下存放css,js,html文件的解决方案)  [限制MVC请求为POST方式](限制MVC请求为POST方式)  [C#文件操作追加、拷贝、删除、移动文件、创建目录、修改文件名、文件夹名](C#文件操作追加、拷贝、删除、移动文件、创建目录、修改文件名、文件夹名)  [C#导出csv](C#导出csv)  [pdf打印](pdf打印)
+[依赖注入](依赖注入)	[mvc项目在IIS访问出现404](mvc项目在IIS访问出现404)  [IIS不支持WebAPI的处理](IIS不支持WebAPI的处理)  [C#命令行编绎](C#命令行编绎)  [snowflake算法](snowflake算法)  [mvc的Views目录下存放css,js,html文件的解决方案](mvc的Views目录下存放css,js,html文件的解决方案)  [限制MVC请求为POST方式](限制MVC请求为POST方式)  [C#文件操作追加、拷贝、删除、移动文件、创建目录、修改文件名、文件夹名](C#文件操作追加、拷贝、删除、移动文件、创建目录、修改文件名、文件夹名)  [C#导出csv](C#导出csv)  [pdf打印](pdf打印)  [【人民币金额大写】](人民币金额大写)
 ### 二、SQL相关
 [EF系统迁移](EF系统迁移)	[Sql-Server-2014密钥](Sql-Server-2014密钥)		[Sql-Server-操作](Sql-Server-操作)		[SQL-Server-汉字按首字母排序](SQL-Server-汉字按首字母排序)		[sql-server查看所有表的大小](sql-server查看所有表的大小)		[sql](sql)		[sql2](sql2)		[sql3](sql3)		[sqlserver查看操作日志](sqlserver查看操作日志)		[sqlserver生成银行卡号](sqlserver生成银行卡号)		[sql设置主键](sql设置主键)		[sql语句查询时强制区分大小写](sql语句查询时强制区分大小写)		[SQL常用语句](SQL常用语句)  [sql汇总列到单元格](sql汇总列到单元格)  [sql清除数据库中所有的表](sql清除数据库中所有的表)  [SQL清除重复记录](SQL清除重复记录)  [MongoDB备份与恢复](MongoDB备份与恢复)  [连接字符串](连接字符串)  [sql行转列](sql行转列)  [sqlserver导出数据结构数据字典](sqlserver导出数据结构数据字典)
 ### 三、JS相关
