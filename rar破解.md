@@ -33,3 +33,7 @@ fb866be1e3826b5aa126a4d2bfe9336ad63003fc0e71c307fc2c60
 在文件名中输入“rarreg.key"。
 
 点击保存即可
+
+
+去掉rar广告
+Resource Hacker
