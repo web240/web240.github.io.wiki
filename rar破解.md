@@ -36,4 +36,4 @@ fb866be1e3826b5aa126a4d2bfe9336ad63003fc0e71c307fc2c60
 
 
 去掉rar广告
-Resource Hacker
+Resource Hacker 软件找到80行，把最长的替换掉
