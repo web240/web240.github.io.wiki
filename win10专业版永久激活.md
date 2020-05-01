@@ -79,10 +79,13 @@ XNMGC-T2F3H-8KWQK-QM9CK-HCBQP
 XR2XH-NMBQJ-T79Q6-83T78-MR9VC
 
 Win10企业版安装密钥：
+
 Enterprise OEM:NONSLP：XGVPP-NMH47-7TTHJ-W3FW7-8HV2C
 
 企业版（欧盟版，无mediaplayer）Volume:GVLK EnterpriseN：WGGHN-J84D6-QYCPR-T7PJ7-X766F
+
 企业版（长期服务支持分支2015，无edge浏览器）EnterpriseS OEM:NONSLP：FWN7H-PF93Q-4GGP8-M8RF3-MDWWW
+
 企业版（欧盟版，无mediaplayer，无edge浏览器）Volume:GVLK EnterpriseSN：X4R4B-NV6WD-PKTVK-F98BH-4C2J8
 
 ------------------
