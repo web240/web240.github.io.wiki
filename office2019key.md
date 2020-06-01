@@ -48,3 +48,31 @@ U272H-HH2F6-wdG36-ULUpx-pCHTJ
 7LR67-wTxpA-KLUHV-GEK2E-Qw4CK
 
 EUYTH-3KwKL-pJMx7-xBCpw-9U2dd
+
+
+
+Office 2016 64位专业增强版
+
+8djjq-8nr7b-7qy7d-vcgpf-tvj92
+
+　　n8vwk-gp87x-hx6vf-99wd8-k2fqp
+
+　　fmwmq-h8n8x-98wyt-gqvm8-tq8dp
+
+　　xnw69-86kd3-yjhb6-yyyt3-b9892
+
+　　whknr-w6rxw-xbytq-6g76h-bdw92
+
+　　v2v9v-dnkxm-twfj7-bmc4v-wk892
+
+　　7b4bn-dqch8-wfvmd-b9f3t-v6dvc
+
+　　9b3bn-4xmxd-c7c6b-7xj22-rvwdp5
+
+　　twcrt-qvnvh-xtkpm-bv2xx-qv7hc
+
+　　r6wnh-6j9m7-khc4k-y3cvb-dpfqp
+
+　　qqkf2-v2nwt-vfh63-xj6gc-gq8dp
+
+　　qqkdr-pnxg2-x3yjc-rprk2-fx83v
