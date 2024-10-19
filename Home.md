@@ -12,7 +12,7 @@
 ### 五、工具	
 [git操作](git操作)		[git操作1](git操作1)		[Github 简明教程](Github简明教程)	[Markdown语法](Markdown语法)					[wiki编写](wiki编写)		[正则](正则)		[正则11](正则11)		[正则2](正则2)		[正则22](正则22)		[正则表达式](正则表达式)		[git常用操作](git常用操作)  [Git简单上手攻略](Git简单上手攻略)  [github初始操作](github初始操作)  [github常见问题](github常见问题)
 ### 六、资源		
-[程序员](程序员)		[各种激活码](各种激活码)  [C#基础](C#基础)  [sql基础](sql基础)  [win10专业版永久激活](win10专业版永久激活)  [office2019key](office2019key)   [sourse](sourse)
+[程序员](程序员)		[各种激活码](各种激活码)  [C#基础](C#基础)  [sql基础](sql基础)  [win10专业版永久激活](win10专业版永久激活)  [office2019key](office2019key)   [sourse](sourse)  [磁力搜索](磁力搜索)
 ### 七、设计模式
 [面向对象原则](面向对象原则)
 ### 八、其它		
